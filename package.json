@@ -1,0 +1,16 @@
+{
+  "name": "lovers-io-mvp",
+  "version": "0.2.0",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "socket.io": "4.8.1"
+  }
+}
